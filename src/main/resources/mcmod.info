@@ -1,9 +1,9 @@
 [
   {
-    "modid": "betterwater",
-    "name": "Better Water",
-    "description": "Automatically creates water source blocks when breaking blocks near large bodies of water",
-    "version": "2.1",
+    "modid": "tempmisc",
+    "name": "Temp Misc",
+    "description": "Add some random items and blocks for my mod pack.",
+    "version": "1.0",
     "mcversion": "1.7.10",
     "url": "",
     "updateUrl": "",
